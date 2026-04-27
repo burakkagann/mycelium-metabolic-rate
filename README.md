@@ -59,8 +59,8 @@ Tested on Windows 10 + RTX 5070 Ti.
 ## Installation
 
 ```bash
-git clone https://github.com/burakkagann/neural-mycelium.git
-cd neural-mycelium
+git clone https://github.com/burakkagann/mycelium-metabolic-rate.git
+cd mycelium-metabolic-rate
 ```
 
 Create a virtual environment and install dependencies:
