@@ -1,0 +1,10 @@
+# Core simulation + rendering
+numpy
+pygame
+moderngl
+scipy
+Pillow
+
+# Hardware metrics (NVIDIA GPUs only)
+pynvml
+psutil
